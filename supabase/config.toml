@@ -1,0 +1,4 @@
+project_id = "dlbumyfyowyixzslmagw"
+
+[functions.get-travel-options]
+verify_jwt = false
